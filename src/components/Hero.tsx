@@ -15,9 +15,6 @@ import {
   Zap,
   ShieldCheck,
   HeartPulse,
-  Dumbbell,
-  Play,
-  RotateCw,
   Sparkles
 } from 'lucide-react';
 
@@ -147,7 +144,7 @@ export const Hero: React.FC = () => {
         ></div>
       </motion.div>
 
-      {/* 2. Giant Watermark Typography (Counter-scrolling) */}
+      {/* 2. Giant Watermark Typography */}
       <motion.div
         style={{ x: textDriftX }}
         className="absolute top-20 left-0 whitespace-nowrap z-0 pointer-events-none select-none opacity-[0.04] flex gap-12 font-black text-[12vw] tracking-tighter uppercase font-sans text-white leading-none"
@@ -194,7 +191,7 @@ export const Hero: React.FC = () => {
         {/* Hero Split Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* Left Column: Kinetic Text Engine */}
+          {/* Left Column */}
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono font-bold text-neutral-300">
               <span className="text-[#ccff00]">{activeDiscipline.tag}</span>
@@ -229,7 +226,7 @@ export const Hero: React.FC = () => {
               </motion.div>
             </AnimatePresence>
 
-            {/* CTAs with Dynamic Glow */}
+            {/* CTAs */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
               <a
                 href="#trial"
@@ -270,7 +267,7 @@ export const Hero: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: 3D Holographic Stage with Tilt Physics */}
+          {/* Right Column: 3D Holographic Stage */}
           <div className="lg:col-span-6 flex items-center justify-center perspective-[1200px]">
             <motion.div
               onMouseMove={handleMouseMove}
@@ -282,7 +279,6 @@ export const Hero: React.FC = () => {
               }}
               className="relative w-full max-w-lg aspect-[4/4.8] rounded-[2.5rem] bg-[#111116] border border-white/15 p-4 shadow-2xl group cursor-grab active:cursor-grabbing"
             >
-              {/* Image Container with Dynamic Transition */}
               <div className="relative w-full h-full rounded-[2rem] overflow-hidden bg-black">
                 <AnimatePresence mode="wait">
                   <motion.img
@@ -299,7 +295,7 @@ export const Hero: React.FC = () => {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#08080c] via-black/30 to-transparent"></div>
 
-                {/* Floating HUD Widget 1: Top Left */}
+                {/* HUD Top Left */}
                 <div
                   style={{ transform: 'translateZ(40px)' }}
                   className="absolute top-5 left-5 bg-black/75 backdrop-blur-xl border border-white/15 px-3.5 py-2 rounded-2xl flex items-center gap-2.5 shadow-xl"
@@ -310,7 +306,7 @@ export const Hero: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Floating HUD Widget 2: Top Right (Watts) */}
+                {/* HUD Top Right */}
                 <div
                   style={{ transform: 'translateZ(50px)' }}
                   className="absolute top-5 right-5 bg-black/75 backdrop-blur-xl border border-[#ccff00]/40 px-3 py-1.5 rounded-xl font-mono text-[10px] font-bold text-[#ccff00] shadow-lg"
@@ -318,7 +314,7 @@ export const Hero: React.FC = () => {
                   ⚡ {activeDiscipline.wattage} OUTPUT
                 </div>
 
-                {/* Floating HUD Card 3: Bottom Full Telemetry Matrix */}
+                {/* HUD Bottom Telemetry */}
                 <div
                   style={{ transform: 'translateZ(60px)' }}
                   className="absolute bottom-5 left-5 right-5 p-5 rounded-2xl bg-[#0e0e13]/90 backdrop-blur-2xl border border-white/15 shadow-2xl space-y-3"
@@ -349,7 +345,6 @@ export const Hero: React.FC = () => {
                 </div>
               </div>
 
-              {/* Dynamic Outer Aura Glow */}
               <div
                 className="absolute -inset-2 rounded-[2.8rem] blur-2xl opacity-40 transition-colors duration-700 pointer-events-none -z-10"
                 style={{ backgroundColor: activeDiscipline.accent }}
